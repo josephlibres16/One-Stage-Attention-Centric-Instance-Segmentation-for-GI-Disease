@@ -1,0 +1,8 @@
+streamlit
+ultralytics
+opencv-python-headless
+Pillow
+numpy
+pandas
+altair
+protobuf==3.20.3
